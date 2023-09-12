@@ -4,7 +4,5 @@ Labs
 * [Week 1 Vcenter: Remote Access + Snapshot](https://github.com/JosephMayfield/SYS-255-03/wiki/Vcenter:-Remote-Access---Snapshot)
 * [Lab 01 | Environment Setup ](https://github.com/JosephMayfield/SYS-255-03/wiki/Lab-01-%7C-Environment-Set-Up)
 
+## Week 2 
 
-Week Notes
- 
-* 
