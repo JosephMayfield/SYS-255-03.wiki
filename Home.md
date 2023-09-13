@@ -7,4 +7,5 @@ Labs
 ## Week 2 
 
 * [Lab 2-1 A Deeper Look At DNS](https://github.com/JosephMayfield/SYS-255-03/wiki/A-Deeper-Look-at-DNS)
+* [Lab 02 | DNS + ADDS Role](https://github.com/JosephMayfield/SYS-255-03/wiki/Week-2-%7C-Lab-02-%7C-DNS---ADDS-Role)
 
