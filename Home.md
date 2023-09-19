@@ -10,4 +10,4 @@ Labs
 * [Lab 02 | DNS + ADDS Role](https://github.com/JosephMayfield/SYS-255-03/wiki/Week-2-%7C-Lab-02-%7C-DNS---ADDS-Role)
 
 ## Week 3
-*[Lab03 - Linux](https://github.com/JosephMayfield/SYS-255-03/wiki/_new?wiki%5Bname%5D=_Sidebar)
+* [Lab 3 - Linux](https://github.com/JosephMayfield/SYS-255-03/wiki/Lab03-%E2%80%90-Linux) 
