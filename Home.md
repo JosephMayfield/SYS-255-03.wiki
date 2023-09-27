@@ -13,3 +13,5 @@ Labs
 * [Lab 3 - Linux](https://github.com/JosephMayfield/SYS-255-03/wiki/Lab03-%E2%80%90-Linux) 
 
 ## Week 4
+
+* [Lab 4 - DHCP](https://github.com/JosephMayfield/SYS-255-03/wiki/Week-4-Lab04-%E2%80%90-DHCP)
