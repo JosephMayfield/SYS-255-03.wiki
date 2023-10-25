@@ -22,3 +22,5 @@ Labs
 * [Lab 5 - ADDS and Group Policy](https://github.com/JosephMayfield/SYS-255-03/wiki/Lab-5-%E2%80%90-ADDS-and-Group-Policy)
 
 ## DHCP Is Down !!!
+
+* [DHCP IS DOWN](https://github.com/JosephMayfield/SYS-255-03/wiki/DHCP-IS-DOWN-!!!)
